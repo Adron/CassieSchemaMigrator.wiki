@@ -8,3 +8,5 @@
 
 35:00 - Debugging broken tests.
 
+1:22:25 - Figuring out how to use IComparer<t> to get a sorted list of schema migrations for up or down migration to occur.
+
